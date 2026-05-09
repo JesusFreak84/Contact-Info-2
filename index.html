@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Contact Info</title>
+    <link rel="stylesheet" type="text/css" href="contact.css">
+</head>
+
+<body>
+	<form action="#" method="post">
+		<h1>My Contact Info</h1>
+		<div>
+			<label for="name">Name:</label>
+			<input type="text" name="name" id="name"
+				title="Please Enter first and last name" required autofocus autocomplete="off">
+			<span></span>
+		</div>
+		<div>
+			<label for="email">E-Mail:</label>
+			<input type="text" name="email" id="email"
+				title="Please type in emailname@domain" required autocomplete="off">
+			<span></span>
+		</div>
+		<div>
+			<label for="phone">Mobile phone:</label>
+			<input type="tel" name="phone" id="phone" pattern="\d{3}[\-]\d{3}[\-]\d{4}"
+				title="Please enter phone number using this format 999-999-9999" required>
+			<span></span>
+		</div>
+		<div>
+			<label for="zip">ZIP Code:</label>
+			<input type="text" name="zip" id="zip" pattern="\d{5}" 
+				title="Please input your 5 digit zip code" required>
+			<span></span>
+		</div>
+		<div>
+			<label for="dob">Date of Birth:</label>
+			<input type="date" name="dob" id="dob" min="1921-01-01" max="2008-12-31" required>
+			<span></span>
+		</div>
+		<div>
+			<label></label>
+			<button type="submit" id="save">Save</button>
+			<button type="reset" id="reset">Reset</button>
+		</div>
+	</form>
+
+	<script type="module" src="contact.js"></script>
+</body>
+</html>
